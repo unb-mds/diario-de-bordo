@@ -1,0 +1,18 @@
+---
+title: "Após R1 — 02/12/26"
+authors: "Arthur Amaral"
+tags: [Após R1]
+date: 18/11/26
+---
+
+## 10. Compare como você está se sentindo na preparação desta segunda entrega coma forma como se sentiu na primeira.
+
+A preparação para essa segunda entrega foi bem diferente da primeira. Dessa vez, já tínhamos um produto funcional para apresentar, além de um conhecimento maior sobre testes e uma organização melhor das nossas sprints. Isso fez com que o processo fosse mais tranquilo. Apesar disso, ainda estava bastante ansioso, principalmente porque a primeira entrega foi um pouco caótica e queria que dessa vez tudo desse certo. Uma coisa que percebi foi que o trabalho durante essa segunda etapa aconteceu de forma mais constante. A equipe conseguiu manter um ritmo melhor, e todos trabalharam bastante ao longo das semanas, chegando ao final com apenas algumas correções pontuais. Isso me mostrou a importância de manter uma constância durante o desenvolvimento, em vez de deixar grande parte do trabalho para as semanas próximas à entrega. Para as próximas etapas, quero manter essa organização e tentar garantir que o desenvolvimento continue nesse ritmo.
+
+
+## Descreva como as decisões técnicas estão sendo tomadas na sua equipe nesta fase — quem decide, como se chega a um consenso.
+
+Mesmo sendo Scrum Master, dificilmente alguma decisão técnica era tomada somente por mim. Dividimos o projeto em três frentes principais: back-end, front-end e banco de dados. Como não tenho conhecimento profundo de todas as tecnologias utilizadas, acredito que seria pouco produtivo centralizar essas decisões em uma única pessoa. O que acontecia geralmente era que quem estava mais envolvido em determinada frente trazia os problemas e possíveis soluções para a nossa reunião semanal. A partir disso, discutíamos em grupo se aquela decisão fazia sentido e se seria benéfica para o projeto. Depois de chegarmos a um consenso, eu organizava as tarefas e montava o cronograma da sprint. Esse processo me mostrou que ser Scrum Master não significa necessariamente ser a pessoa que toma todas as decisões, mas sim garantir que a equipe consiga discutir os problemas e chegar a uma solução em conjunto. Pretendo continuar trabalhando dessa forma, dando espaço para que cada integrante contribua com aquilo que conhece melhor.
+## Que lacunas técnicas ainda te incomodam, e o que você tem feito, ou pretende fazer, a respeito?
+
+Durante o desenvolvimento do projeto, acabei focando principalmente na parte do front-end, na criação do bot responsável por buscar os editais e no sistema de login. Por conta disso, tive pouco contato com outras partes importantes do produto, principalmente o deploy e o banco de dados, que são áreas indispensáveis no desenvolvimento de um software. Percebi que, apesar de ter conseguido contribuir bastante em algumas partes do projeto, ainda tenho uma visão limitada de como funciona o desenvolvimento de um produto como um todo. Consigo trabalhar em algumas funcionalidades, mas gostaria de entender melhor como todas essas partes se conectam, desde o armazenamento das informações até a disponibilização do sistema para os usuários. Por isso, pretendo aproveitar as férias para desenvolver algum projeto pessoal, colocando em prática o que aprendi durante a matéria e explorando essas áreas com as quais tive menos contato. Quero dar uma atenção especial ao banco de dados, pois é uma área que começou a despertar meu interesse e que gostaria de aprofundar melhor.
