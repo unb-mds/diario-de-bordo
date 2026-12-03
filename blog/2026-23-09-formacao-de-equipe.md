@@ -49,3 +49,12 @@ Uma lacuna que ainda me incomoda é a de arquitetura de software. Consigo implem
 
 ## Reflita sobre toda a disciplina: o que essa experiência te aproximou, ou não, de como você imagina o trabalho profissional em desenvolvimento de software?
 A disciplina me aproximou bastante do trabalho profissional. Percebi que boa parte do trabalho é se organizar com a equipe: escrever issues claras, seguir padrões e revisar PRs. Também vi que muitas decisões técnicas não estão nos requisitos e precisam ser justificadas. O que ainda é diferente do mercado é a falta de tempo, já que o projeto disputa espaço com outras matérias, e o fato de estarmos aprendendo as ferramentas enquanto entregamos.
+
+## Descreva a evolução da colaboração da sua equipe do início ao fim do semestre.
+No começo foi meio difícil pegar o ritmo e conseguir entregar alguma coisa toda semana, ainda mais tendo que conciliar com as outras matérias. Mas, com o tempo, a gente começou a usar melhor o GitHub Projects, as issues e as milestones para organizar as sprints, e a comunicação do grupo ficou bem mais rápida.
+
+## Se você pudesse voltar ao início do semestre sabendo o que sabe agora, o que faria diferente?
+Eu estudaria Docker e como funciona o CI antes de sair programando, porque perdi muito tempo resolvendo problema de ambiente em vez de código. Também tentaria me organizar melhor entre o projeto e as outras matérias, para conseguir contribuir de forma mais constante. E pegaria algumas tarefas de frontend também, e não só de backend, para entender o sistema inteiro e aprender mais.
+
+## O que você levaria desta experiência para um contexto profissional real?
+Com certeza a forma de organizar o backend em camadas. Separar router, service, repository e domínio deixou o código bem mais fácil de entender e de mexer depois. Também aprendi a importância dos testes: com eles, eu conseguia mudar alguma coisa sem ficar com medo de quebrar o resto. E o trabalho em grupo, porque dividir as tarefas, combinar as decisões e juntar o meu código com o dos colegas foi uma experiência que eu ainda não tinha tido e que acho que vai ser muito útil no mercado.
